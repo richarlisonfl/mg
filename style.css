@@ -10,6 +10,7 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    scroll-behavior: smooth;
 }
 main {
     flex: 1;
@@ -74,10 +75,15 @@ header {
     background-color: #edc74b;
     color: #5b470b;
 }
+.faixa{
+    background-color: #f7af9a;
+    height: 10px;
+
+}
 
 
 footer {
-    background-color: #87A878;;
+    background-color: #87A878;
     color: #fefcfb;
     text-align: center;
     padding: 15px;
@@ -165,3 +171,158 @@ footer p {
         font-size: 12px;
     }
 }
+
+.promo {
+    background-color: #20201E;
+    color: #FEFCFB;
+
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+
+    border: 2px solid #edc74b;
+    border-radius: 24px;
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.promo-header {
+    text-align: center;
+}
+
+.promo-header h2 {
+    color: #edc74b;
+    margin-bottom: 10px;
+}
+
+.promo-header p {
+    line-height: 1.6;
+}
+
+/* Área do produto */
+.promo-produto {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Fotografia */
+.promo-foto {
+    flex: 1;
+    position: relative;
+}
+
+.foto-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    height: 280px;
+    background-color: #87A878;
+    color: #FEFCFB;
+    border-radius: 15px;
+}
+
+.placeholder-logo {
+    font-size: 42px;
+    font-weight: 700;
+    color: #edc74b;
+}
+
+.promo-foto img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    position: relative;
+}
+
+
+.promo-desconto {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+
+    background-color: #edc74b;
+    color: #20201E;
+
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+
+.promo-info {
+    flex: 1;
+}
+
+.promo-info h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.promo-descricao {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.promo-preco-antigo {
+    color: #b9b9b9;
+    text-decoration: line-through;
+}
+
+.promo-preco {
+    color: #edc74b;
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+
+    .promo {
+        width: 95%;
+        padding: 18px;
+        gap: 20px;
+        border-radius: 18px;
+    }
+
+    .promo-header h2 {
+        font-size: 21px;
+    }
+
+    .promo-header p {
+        font-size: 14px;
+    }
+
+    .promo-produto {
+        flex-direction: column;
+        gap: 18px;
+        align-items: stretch;
+    }
+
+    .promo-foto img {
+        height: 220px;
+    }
+
+    .foto-placeholder {
+        height: 220px;
+    }
+
+    .promo-info h3 {
+        font-size: 20px;
+    }
+
+    .promo-preco {
+        font-size: 24px;
+    }
+}
+

@@ -1,0 +1,93 @@
+.pagina-contato {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.pagina-contato > h1 {
+    margin-bottom: 30px;
+    color: #20201E;
+    font-size: 30px;
+}
+
+.formulario-contato {
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 32px;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(32, 32, 30, 0.08);
+    text-align: left;
+}
+
+.formulario-contato h2 {
+    margin-bottom: 24px;
+    color: #20201E;
+    font-size: 22px;
+    text-align: center;
+}
+
+.campo-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.campo-contato label {
+    color: #353535;
+    font-weight: 500;
+}
+
+.campo-contato input,
+.campo-contato textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #B9B9B9;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #20201E;
+    font: inherit;
+}
+
+.campo-contato textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.campo-contato input:focus,
+.campo-contato textarea:focus {
+    outline: 2px solid #87A878;
+    outline-offset: 2px;
+}
+
+.formulario-contato button {
+    display: block;
+    min-width: 130px;
+    margin: 8px auto 0;
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 24px;
+    background-color: #87A878;
+    color: #FFFFFF;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.formulario-contato button:hover,
+.formulario-contato button:focus-visible {
+    background-color: #6F9160;
+}
+
+@media (max-width: 480px) {
+    .pagina-contato > h1 {
+        font-size: 24px;
+    }
+
+    .formulario-contato {
+        padding: 24px 18px;
+    }
+}

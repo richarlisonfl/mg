@@ -1,0 +1,259 @@
+.secao-categorias {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.secao-categorias h1 {
+    margin-bottom: 20px;
+    color: #20201E;
+    font-size: 28px;
+}
+
+.grid-categorias {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+}
+
+.categoria-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    text-align: center;
+
+}
+
+.categoria-card > a {
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+}
+
+.categoria-card > a:focus-visible {
+    outline: 2px solid #edc74b;
+    outline-offset: 6px;
+}
+
+.imagem-categoria {
+    width: 110px;
+    height: 110px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    border: 3px solid #edc74b;
+    border-radius: 50%;
+    background-color: #87A878;
+    transition: transform 0.2s ease;
+}
+
+.categoria-card > a:hover .imagem-categoria,
+.categoria-card > a:focus-visible .imagem-categoria {
+    transform: scale(1.05);
+}
+
+.imagem-categoria img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.categoria-card h2 {
+    margin-bottom: 8px;
+    color: #353535;
+}
+
+.categoria-card p {
+    color: #777777;
+    font-weight: 400;
+}
+
+.banner-categoria {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    width: 100%;
+    max-width: 1100px;
+    min-height: 320px;
+    margin: 50px auto;
+    overflow: hidden;
+    background-color: #20201E;
+    color: #FEFCFB;
+}
+
+.conteudo-banner {
+    padding: 40px;
+}
+
+.conteudo-banner > p:first-child {
+    color: #edc74b;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.conteudo-banner h2 {
+    margin: 10px 0 15px;
+    color: #edc74b;
+    font-size: 42px;
+}
+
+.conteudo-banner a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #edc74b;
+    color: #20201E;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.banner-categoria > img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.secao-colecao {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.secao-colecao > h2 {
+    margin-top: 35px;
+    margin-bottom: 25px;
+}
+
+.grade-itens {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.item-catalogo {
+    min-width: 0;
+}
+
+.item-catalogo > img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.item-catalogo h3 {
+    margin: 12px 0 6px;
+    color: #353535;
+    font-size: 16px;
+}
+
+.item-descricao {
+    min-height: 44px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.item-preco {
+    margin-top: 10px;
+    color: #353535;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.botao-voltar-topo {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    background-color: #edc74b;
+    color: #20201E;
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(32, 32, 30, 0.25);
+}
+
+.botao-voltar-topo:hover,
+.botao-voltar-topo:focus-visible {
+    background-color: #20201E;
+    color: #edc74b;
+}
+
+@media (max-width: 900px) {
+    .grade-itens {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .grid-categorias {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .banner-categoria {
+        grid-template-columns: 1fr;
+        margin: 35px auto;
+    }
+
+    .conteudo-banner {
+        padding: 28px 20px;
+    }
+
+    .conteudo-banner h2 {
+        font-size: 34px;
+    }
+
+    .banner-categoria > img {
+        height: 240px;
+    }
+
+    .grade-itens {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .item-catalogo > img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .secao-categorias h1 {
+        font-size: 22px;
+    }
+
+    .grid-categorias {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .imagem-categoria {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@media (max-width: 380px) {
+    .grade-itens {
+        grid-template-columns: 1fr;
+    }
+
+    .item-catalogo > img {
+        height: 260px;
+    }
+}
