@@ -4,7 +4,7 @@
       "id": "aneis",
       "nome": "Anéis",
       "precoInicial": 99.99,
-      "imagemCategoria": "img/aneis.png",
+      "imagemCategoria": "img/Unico_Anello.jpg",
       "imagemBanner": "img/aneis.png",
       "descricaoBanner": "Encontre a peça que representa sua história, com opções inspiradas em universos lendários e mágicos."
     },
@@ -14,7 +14,7 @@
       "precoInicial": 19.99,
       "imagemBanner": "img/brincos.png",
       "descricaoBanner": "Escolha brincos delicados e expressivos para completar seus momentos especiais.",
-      "imagemCategoria": "img/brincos.png"
+      "imagemCategoria": "img/Scb4e59698b6d4643a543380b383791fbJ.jpg"
     },
     {
       "id": "colares",
@@ -22,7 +22,7 @@
       "precoInicial": 29.99,
       "imagemBanner": "img/colares.png",
       "descricaoBanner": "Descubra colares que transformam sua personalidade em uma joia única.",
-      "imagemCategoria": "img/colares.png"
+      "imagemCategoria": "img/ac42836f5fed8e0726a642196b5ba17b.jpeg"
     },
     {
       "id": "pulseiras",
@@ -30,7 +30,7 @@
       "precoInicial": 19.99,
       "imagemBanner": "img/pulseiras.png",
       "descricaoBanner": "Combine pulseiras especiais e leve um detalhe mágico para seu dia a dia.",
-      "imagemCategoria": "img/pulseiras.png"
+      "imagemCategoria": "img/619nmq05sVL.jpg"
     }
   ],
   "produtos": [
