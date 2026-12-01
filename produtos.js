@@ -16,7 +16,7 @@ function renderizarCategoria(categoria) {
     const linkCategoria = atalho.querySelector("a");
 
     linkCategoria.href = `#colecao-${categoria.id}`;
-    atalho.querySelector("img").src = categoria.imagem;
+    atalho.querySelector("img").src = categoria.imagemCategoria;
     atalho.querySelector("img").alt = categoria.nome;
     atalho.querySelector("h2").textContent = categoria.nome;
     atalho.querySelector("p").textContent =
