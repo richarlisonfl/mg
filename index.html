@@ -90,52 +90,50 @@
 
         <h2 id="titulo-colecoes">Nossas Coleções</h2>
 
-        <section class="produtos" aria-labelledby="titulo-colecoes">
+        <section class="produtos" aria-labelledby="titulo-colecoes"></section>
 
+        <template id="templateColecaoIndex">
             <article class="card">
-                <figure class="card-imagem">
-                    <img src="img/colares.png" alt="Coleção de colares Mangata Gallo">
-                </figure>
-
-                <h3>Colares</h3>
-                <p>Conheça nossa coleção de colares.</p>
+                <a>
+                    <figure class="card-imagem">
+                        <img src="" alt="">
+                    </figure>
+                    <h3></h3>
+                    <p></p>
+                </a>
             </article>
-
-            <article class="card">
-                <figure class="card-imagem">
-                    <img src="img/aneis.png" alt="Coleção de anéis Mangata Gallo">
-                </figure>
-                <h3>Anéis</h3>
-                <p>Descubra peças para todos os momentos.</p>
-            </article>
-
-            <article class="card">
-                <figure class="card-imagem">
-                    <img src="img/brincos.png" alt="Coleção de brincos Mangata Gallo">
-                </figure>
-                <h3>Brincos</h3>
-                <p>Elegância e sofisticação em cada detalhe.</p>
-            </article>
-        </section>
+        </template>
 
         <section class="sobre">
 
-            <h2>Mais que acessórios. Histórias para carregar.</h2>
+    <h2>Mais que acessórios. Histórias para carregar.</h2>
 
-            <p>
-                A Mangata Gallo acredita que cada pessoa possui
-                um universo próprio. Nossa proposta é transformar
-                a paixão pela fantasia, literatura, cinema e cultura
-                geek em peças que expressem personalidade,
-                criatividade e identidade.
-            </p>
+    <p style="text-align: justify; line-height: 1.8;">
+        A Mangata Gallo acredita que, com grandes poderes, vêm grandes responsabilidades, 
+        e que cada pessoa carrega um universo tão único quanto uma galáxia muito, muito distante.
 
-            <p>
-                Porque algumas histórias são tão especiais
-                que merecem fazer parte da nossa vida.
-            </p>
+        Somos movidos por mundos fantásticos, cartas de Hogwarts, viagens pela Terra-média, 
+        heróis que salvam o multiverso, portais para outras dimensões e histórias que nos fazem 
+        acreditar que a magia existe, mesmo fora das páginas e das telas.
 
-        </section>
+        Transformamos a paixão por fantasia, literatura, cinema, games e cultura geek em peças 
+        que vão além de acessórios: são artefatos de identidade, símbolos de nossas jornadas 
+        e fragmentos dos universos que habitam em nós.
+
+        Porque todo herói tem sua história, todo aventureiro carrega seu inventário 
+        e todo mundo merece seu próprio item lendário.
+
+        <br><br>
+        <strong style="display: block; text-align: center;">
+            Seu universo. Suas regras. Sua lenda.
+        </strong>
+
+        <i style="display: block; text-align: center; margin-top: 8px;">
+            Mangata Gallo — vista aquilo que faz parte de você.
+        </i>
+    </p>
+
+</section>
 
     </main>
 
@@ -144,6 +142,29 @@
         <p>&copy; 2026 Mangata Gallo. Todos os direitos reservados.</p>
     </footer>
 
+    <script>
+        const gradeColecoes = document.querySelector(".produtos");
+        const templateColecaoIndex = document.querySelector("#templateColecaoIndex");
+
+        function renderizarColecao(categoria) {
+            const card = templateColecaoIndex.content.cloneNode(true);
+            const link = card.querySelector("a");
+
+            link.href = `produtos.html#colecao-${categoria.id}`;
+            card.querySelector("img").src = categoria.imagemBanner;
+            card.querySelector("img").alt = `Coleção de ${categoria.nome} Mangata Gallo`;
+            card.querySelector("h3").textContent = categoria.nome;
+            card.querySelector("p").textContent = categoria.descricaoBanner;
+
+            gradeColecoes.append(card);
+        }
+
+        fetch("produtos.json")
+            .then((resposta) => resposta.json())
+            .then((dados) => {
+                dados.categorias.forEach(renderizarColecao);
+            });
+    </script>
 </body>
 
 </html>

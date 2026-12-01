@@ -1,10 +1,10 @@
-.secao-categorias {
+.categorias {
     width: 100%;
     max-width: 1100px;
     margin: 0 auto;
 }
 
-.secao-categorias h1 {
+.categorias h1 {
     margin-bottom: 20px;
     color: #20201E;
     font-size: 28px;
@@ -119,13 +119,13 @@
     object-fit: cover;
 }
 
-.secao-colecao {
+.colecao {
     width: 100%;
     max-width: 1100px;
     margin: 0 auto;
 }
 
-.secao-colecao > h2 {
+.colecao > h2 {
     margin-top: 35px;
     margin-bottom: 25px;
 }
@@ -234,7 +234,7 @@
 }
 
 @media (max-width: 480px) {
-    .secao-categorias h1 {
+    .categorias h1 {
         font-size: 22px;
     }
 

@@ -5,10 +5,10 @@ const formatarPreco = new Intl.NumberFormat("pt-BR", {
 
 const gradeCategorias = document.querySelector(".grid-categorias");
 const catalogo = document.querySelector(".catalogo-categorias");
-const templateCategoria = document.querySelector("#template-categoria");
-const templateBanner = document.querySelector("#template-banner-categoria");
-const templateColecao = document.querySelector("#template-secao-colecao");
-const templateProduto = document.querySelector("#template-item-catalogo");
+const templateCategoria = document.querySelector("#templateCategoria");
+const templateBanner = document.querySelector("#templateBannerCategoria");
+const templateColecao = document.querySelector("#templateColecao");
+const templateProduto = document.querySelector("#templateItemCatalogo");
 
 function renderizarCategoria(categoria) {
     const atalho = templateCategoria.content.cloneNode(true);
@@ -51,7 +51,7 @@ function renderizarProduto(produto) {
     cartao.querySelector("img").alt = produto.nome;
     cartao.querySelector("h3").textContent = produto.nome;
     cartao.querySelector(".item-descricao").textContent = produto.descricao;
-    cartao.querySelector(".preco-a-vista").textContent = precoAVista;
+    cartao.querySelector(".precoavista").textContent = precoAVista;
     cartao.querySelector(".quantidade-parcelas").textContent = produto.quantidadeParcelas;
     cartao.querySelector(".preco-parcela").textContent = valorParcela;
 
@@ -66,4 +66,12 @@ fetch("produtos.json")
     .then((dados) => {
         dados.categorias.forEach(renderizarCategoria);
         dados.produtos.forEach(renderizarProduto);
+
+        if (window.location.hash) {
+            const destino = document.getElementById(window.location.hash.slice(1));
+
+            if (destino) {
+                destino.scrollIntoView();
+            }
+        }
     });

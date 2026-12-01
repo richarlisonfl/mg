@@ -21,6 +21,17 @@
     border-radius: 10px;
 }
 
+.card > a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.card > a:focus-visible {
+    outline: 2px solid #edc74b;
+    outline-offset: 4px;
+}
+
 .card-imagem img{
     width: 100%;
     height: 180px;

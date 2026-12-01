@@ -26,18 +26,19 @@
                 <li><a href="localizacao.html">Localização</a></li>
             </ul>
         </nav>
-        
+
     </header>
 
+
+
     <main>
-        <section class="secao-categorias">
+        <section class="categorias">
             <h1>COMPRE POR CATEGORIA</h1>
-            <div class="grid-categorias"></div>
+            <div class="grid-categorias">
+                <!-- Aqui vai vir as categorias -->                
+            </div>
         </section>
-
-        <div class="catalogo-categorias"></div>
-
-        <template id="template-categoria">
+        <template id="templateCategoria">
             <article class="categoria-card">
                 <a>
                     <div class="imagem-categoria">
@@ -49,7 +50,14 @@
             </article>
         </template>
 
-        <template id="template-banner-categoria">
+
+
+
+
+        <div class="catalogo-categorias">
+            <!-- Aqui vão vir os catalogos das caterogias -->
+        </div>
+        <template id="templateBannerCategoria">
             <section class="banner-categoria">
                 <div class="conteudo-banner">
                     <p>Categoria em destaque</p>
@@ -61,19 +69,22 @@
             </section>
         </template>
 
-        <template id="template-secao-colecao">
-            <section class="secao-colecao">
+        <template id="templateColecao">
+            <section class="colecao">
                 <h2></h2>
-                <div class="grade-itens"></div>
+                <div class="grade-itens">
+                    <!-- Aqui vão os itens do catalogo -->
+                </div>
             </section>
         </template>
 
-        <template id="template-item-catalogo">
+        <template id="templateItemCatalogo">
             <article class="item-catalogo">
                 <img src="" alt="">
                 <h3></h3>
                 <p class="item-descricao"></p>
-                <p class="item-preco">À vista: <strong class="preco-a-vista"></strong> ou em até <span class="quantidade-parcelas"></span>x de <strong class="preco-parcela"></strong> sem juros</p>
+                <p class="item-preco">
+                    À vista: <strong class="precoavista"></strong> ou em até <span class="quantidade-parcelas"></span>x de <strong class="preco-parcela"></strong> sem juros</p>
             </article>
         </template>
     </main>
