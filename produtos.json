@@ -33,6 +33,22 @@
       "imagemCategoria": "img/619nmq05sVL.jpg"
     }
   ],
+  "promocoes": [
+    {
+      "chamada": "Uma peça especial para sua coleção",
+      "titulo": "Toda lenda começa com um símbolo.",
+      "introducao": "Explore joias inspiradas em universos fantásticos, histórias lendárias e personagens inesquecíveis. Leve um pouco da magia dos seus mundos favoritos para o seu dia a dia.",
+      "imagem": "img/anel-um-anel.png",
+      "textoAlternativo": "Anel inspirado em artefatos lendários da fantasia",
+      "etiqueta": "Destaque da coleção",
+      "nome": "O Anel da Lenda",
+      "descricao": "Uma joia inspirada nos artefatos lendários da Terra-média. Para quem carrega a fantasia consigo, mesmo fora dos livros e das telas.",
+      "precoOriginal": 149.9,
+      "precoPromocional": 119.9,
+      "textoBotao": "Descubra a coleção",
+      "link": "produtos.html#colecao-aneis"
+    }
+  ],
   "produtos": [
     {
       "categoria": "aneis",

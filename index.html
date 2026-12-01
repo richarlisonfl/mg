@@ -31,55 +31,36 @@
     </header>
 
     <main>
-        <!-- <div class="promo">
-            <h3>Seção Pormocional</h3>
-            <p>
-                Um detalhe que transforma tudo.
-                Descubra peças que unem elegância, delicadeza e personalidade. Encontre a joia que traduz seu estilo e torna cada momento ainda mais especial.
-                Sua beleza, seu brilho, sua história.
-            </p>
-        </div> -->
-        <section class="promo">
-            <div class="promo-foto">
-                <div class="foto-placeholder">
-                    <span class="placeholder-logo">M.G.</span>
-                    <span>DESTAQUE</span>
-                </div>
-                <img src="img/anel-um-anel.png" alt="Anel inspirado em artefatos lendários da fantasia">
-                <span class="promo-desconto">-20% OFF</span>
-            </div>
-
-            <div class="promo-info">
-                <div class="promo-header">
-                    <p class="promo-kicker">Uma peça especial para sua coleção</p>
-                    <h2>Toda lenda começa com um símbolo.</h2>
-                    <p>
-                        Explore joias inspiradas em universos fantásticos,
-                        histórias lendárias e personagens inesquecíveis.
-                        Leve um pouco da magia dos seus mundos favoritos
-                        para o seu dia a dia.
-                    </p>
+        <section class="promocoes" aria-label="Ofertas em destaque"></section>
+        <template id="templatePromocao">
+            <article class="promo">
+                <div class="promo-foto">
+                    <img src="" alt="">
+                    <span class="promo-desconto"></span>
                 </div>
 
-                <div class="promo-produto">
-                    <p class="promo-etiqueta">Destaque da coleção</p>
-                    <h3>O Anel da Lenda</h3>
-                    <p class="promo-descricao">
-                        Uma joia inspirada nos artefatos lendários
-                        da Terra-média. Para quem carrega a fantasia
-                        consigo, mesmo fora dos livros e das telas.
-                    </p>
-
-                    <div class="promo-precos">
-                        <p class="promo-preco-antigo">R$ 149,90</p>
-                        <p class="promo-preco">R$ 119,90</p>
+                <div class="promo-info">
+                    <div class="promo-header">
+                        <p class="promo-kicker"></p>
+                        <h2></h2>
+                        <p class="promo-introducao"></p>
                     </div>
-                    <a class="promo-cta" href="produtos.html#colecao-aneis">
-                        Descubra a coleção <span aria-hidden="true">→</span>
-                    </a>
+
+                    <div class="promo-produto">
+                        <p class="promo-etiqueta"></p>
+                        <h3></h3>
+                        <p class="promo-descricao"></p>
+                        <div class="promo-precos">
+                            <p class="promo-preco-antigo"></p>
+                            <p class="promo-preco"></p>
+                        </div>
+                        <a class="promo-cta" href="">
+                            <span></span><span aria-hidden="true">→</span>
+                        </a>
+                    </div>
                 </div>
-            </div>
-        </section>
+            </article>
+        </template>
 
         <h2 id="titulo-colecoes">Nossas Coleções</h2>
 
@@ -98,36 +79,32 @@
         </template>
 
         <section class="sobre">
+            <h2>Mais que acessórios. Histórias para carregar.</h2>
+            <p style="text-align: justify; line-height: 1.8;">
+                A Mangata Gallo acredita que, com grandes poderes, vêm grandes responsabilidades,
+                e que cada pessoa carrega um universo tão único quanto uma galáxia muito, muito distante.
 
-    <h2>Mais que acessórios. Histórias para carregar.</h2>
+                Somos movidos por mundos fantásticos, cartas de Hogwarts, viagens pela Terra-média,
+                heróis que salvam o multiverso, portais para outras dimensões e histórias que nos fazem
+                acreditar que a magia existe, mesmo fora das páginas e das telas.
 
-    <p style="text-align: justify; line-height: 1.8;">
-        A Mangata Gallo acredita que, com grandes poderes, vêm grandes responsabilidades, 
-        e que cada pessoa carrega um universo tão único quanto uma galáxia muito, muito distante.
+                Transformamos a paixão por fantasia, literatura, cinema, games e cultura geek em peças
+                que vão além de acessórios: são artefatos de identidade, símbolos de nossas jornadas
+                e fragmentos dos universos que habitam em nós.
 
-        Somos movidos por mundos fantásticos, cartas de Hogwarts, viagens pela Terra-média, 
-        heróis que salvam o multiverso, portais para outras dimensões e histórias que nos fazem 
-        acreditar que a magia existe, mesmo fora das páginas e das telas.
+                Porque todo herói tem sua história, todo aventureiro carrega seu inventário
+                e todo mundo merece seu próprio item lendário.
 
-        Transformamos a paixão por fantasia, literatura, cinema, games e cultura geek em peças 
-        que vão além de acessórios: são artefatos de identidade, símbolos de nossas jornadas 
-        e fragmentos dos universos que habitam em nós.
+                <br><br>
+                <strong style="display: block; text-align: center;">
+                    Seu universo. Suas regras. Sua lenda.
+                </strong>
 
-        Porque todo herói tem sua história, todo aventureiro carrega seu inventário 
-        e todo mundo merece seu próprio item lendário.
-
-        <br><br>
-        <strong style="display: block; text-align: center;">
-            Seu universo. Suas regras. Sua lenda.
-        </strong>
-
-        <i style="display: block; text-align: center; margin-top: 8px;">
-            Mangata Gallo — vista aquilo que faz parte de você.
-        </i>
-    </p>
-
-</section>
-
+                <i style="display: block; text-align: center; margin-top: 8px;">
+                    Mangata Gallo — vista aquilo que faz parte de você.
+                </i>
+            </p>
+        </section>
     </main>
 
     <footer>
@@ -138,6 +115,48 @@
     <script>
         const gradeColecoes = document.querySelector(".produtos");
         const templateColecaoIndex = document.querySelector("#templateColecaoIndex");
+        const listaPromocoes = document.querySelector(".promocoes");
+        const templatePromocao = document.querySelector("#templatePromocao");
+        const formatarPreco = new Intl.NumberFormat("pt-BR", {
+            style: "currency",
+            currency: "BRL"
+        });
+
+        function renderizarPromocao(promocao) {
+            const card = templatePromocao.content.cloneNode(true);
+            const imagem = card.querySelector(".promo-foto img");
+            const precoAntigo = card.querySelector(".promo-preco-antigo");
+            const desconto = card.querySelector(".promo-desconto");
+            const percentualDesconto = promocao.precoOriginal > promocao.precoPromocional
+                ? Math.round(
+                    ((promocao.precoOriginal - promocao.precoPromocional)
+                        / promocao.precoOriginal) * 100
+                )
+                : 0;
+
+            imagem.src = promocao.imagem;
+            imagem.alt = promocao.textoAlternativo;
+            card.querySelector(".promo-kicker").textContent = promocao.chamada;
+            card.querySelector(".promo-header h2").textContent = promocao.titulo;
+            card.querySelector(".promo-introducao").textContent = promocao.introducao;
+            card.querySelector(".promo-etiqueta").textContent = promocao.etiqueta;
+            card.querySelector(".promo-produto h3").textContent = promocao.nome;
+            card.querySelector(".promo-descricao").textContent = promocao.descricao;
+            precoAntigo.textContent = formatarPreco.format(promocao.precoOriginal);
+            card.querySelector(".promo-preco").textContent =
+                formatarPreco.format(promocao.precoPromocional);
+            card.querySelector(".promo-cta > span").textContent = promocao.textoBotao;
+            card.querySelector(".promo-cta").href = promocao.link;
+
+            if (percentualDesconto > 0) {
+                desconto.textContent = `-${percentualDesconto}% OFF`;
+            } else {
+                desconto.hidden = true;
+                precoAntigo.hidden = true;
+            }
+
+            listaPromocoes.append(card);
+        }
 
         function renderizarColecao(categoria) {
             const card = templateColecaoIndex.content.cloneNode(true);
@@ -153,9 +172,19 @@
         }
 
         fetch("produtos.json")
-            .then((resposta) => resposta.json())
+            .then((resposta) => {
+                if (!resposta.ok) {
+                    throw new Error(`Falha ao carregar produtos.json: ${resposta.status}`);
+                }
+
+                return resposta.json();
+            })
             .then((dados) => {
                 dados.categorias.forEach(renderizarColecao);
+                dados.promocoes.forEach(renderizarPromocao);
+            })
+            .catch((erro) => {
+                console.error("Erro ao carregar dados da página inicial:", erro);
             });
     </script>
 </body>

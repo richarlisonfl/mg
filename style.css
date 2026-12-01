@@ -208,11 +208,16 @@ footer p {
     color: #edc74b;
     margin-bottom: 12px;
     font-size: clamp(26px, 3.5vw, 38px);
+    text-align: center;
 }
 
 .promo-header p {
     line-height: 1.6;
     color: #E1E0DA;
+}
+
+.promo-introducao {
+    text-align: justify;
 }
 
 /* Área do produto */
@@ -227,24 +232,6 @@ footer p {
     min-height: 420px;
 }
 
-.foto-placeholder {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 8px;
-    background-color: #87A878;
-    color: #FEFCFB;
-}
-
-.placeholder-logo {
-    font-size: 42px;
-    font-weight: 700;
-    color: #edc74b;
-}
-
 .promo-foto img {
     display: block;
     width: 100%;
@@ -256,16 +243,16 @@ footer p {
 
 .promo-desconto {
     position: absolute;
-    top: 18px;
-    left: 18px;
+    top: 24px;
+    left: 24px;
 
     background-color: #edc74b;
     color: #20201E;
 
-    padding: 9px 15px;
+    padding: 16px 26px;
     border-radius: 999px;
     font-weight: bold;
-    font-size: 13px;
+    font-size: 22px;
     box-shadow: 0 5px 16px rgba(32, 32, 30, 0.2);
 }
 
@@ -363,16 +350,19 @@ footer p {
         font-size: 14px;
     }
 
+    .promo-desconto {
+        top: 18px;
+        left: 18px;
+        padding: 9px 15px;
+        font-size: 13px;
+    }
+
     .promo-foto {
         min-height: 260px;
     }
 
     .promo-foto img {
         height: 260px;
-        min-height: 260px;
-    }
-
-    .foto-placeholder {
         min-height: 260px;
     }
 
