@@ -34,14 +34,14 @@
     <main>
         <section class="categorias">
             <h1>COMPRE POR CATEGORIA</h1>
-            <div class="grid-categorias">
+            <div class="opcoes">
                 <!-- Aqui vai vir as categorias -->                
             </div>
         </section>
-        <template id="templateCategoria">
-            <article class="categoria-card">
+        <template id="t_categoria">
+            <article class="cartao">
                 <a>
-                    <div class="imagem-categoria">
+                    <div class="imagem">
                         <img src="" alt="">
                     </div>
                     <h2></h2>
@@ -54,37 +54,37 @@
 
 
 
-        <div class="catalogo-categorias">
+        <div class="catalogo">
             <!-- Aqui vão vir os catalogos das caterogias -->
         </div>
-        <template id="templateBannerCategoria">
-            <section class="banner-categoria">
-                <div class="conteudo-banner">
+        <template id="t_destaque">
+            <section class="destaque">
+                <div class="conteudo">
                     <p>Categoria em destaque</p>
                     <h2></h2>
-                    <p class="descricao-banner"></p>
+                    <p class="texto"></p>
                     <a>Ver coleção</a>
                 </div>
                 <img src="" alt="">
             </section>
         </template>
 
-        <template id="templateColecao">
+        <template id="t_colecao">
             <section class="colecao">
                 <h2></h2>
-                <div class="grade-itens">
+                <div class="grade">
                     <!-- Aqui vão os itens do catalogo -->
                 </div>
             </section>
         </template>
 
-        <template id="templateItemCatalogo">
-            <article class="item-catalogo">
+        <template id="t_produto">
+            <article class="produto">
                 <img src="" alt="">
                 <h3></h3>
-                <p class="item-descricao"></p>
-                <p class="item-preco">
-                    À vista: <strong class="precoavista"></strong> ou em até <span class="quantidade-parcelas"></span>x de <strong class="preco-parcela"></strong> sem juros</p>
+                <p class="detalhe"></p>
+                <p class="preco">
+                    À vista: <strong class="avista"></strong> ou em até <span class="parcelas"></span>x de <strong class="parcela"></strong> sem juros</p>
             </article>
         </template>
     </main>
@@ -94,7 +94,7 @@
         <p>&copy; 2026 Mangata Gallo. Todos os direitos reservados.</p>
     </footer>
 
-    <a class="botao-voltar-topo" href="#topo" aria-label="Voltar ao topo da página">&#8593;</a>
+    <a class="subir" href="#topo" aria-label="Voltar ao topo da página">&#8593;</a>
 
 </body>
 

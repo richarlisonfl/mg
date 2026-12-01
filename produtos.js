@@ -1,73 +1,70 @@
-const formatarPreco = new Intl.NumberFormat("pt-BR", {
+const moeda = new Intl.NumberFormat("pt-BR", {
     style: "currency",
     currency: "BRL"
 });
 
-/* Estrutura: containers e templates definidos em produtos.html. */
-const gradeCategorias = document.querySelector(".grid-categorias");
-const catalogo = document.querySelector(".catalogo-categorias");
-const templateCategoria = document.querySelector("#templateCategoria");
-const templateBanner = document.querySelector("#templateBannerCategoria");
-const templateColecao = document.querySelector("#templateColecao");
-const templateProduto = document.querySelector("#templateItemCatalogo");
+const opcoes = document.querySelector(".opcoes");
+const t_categoria = document.querySelector("#t_categoria");
 
-function renderizarCategoria(categoria) {
-    const atalho = templateCategoria.content.cloneNode(true);
-    const linkCategoria = atalho.querySelector("a");
+const catalogo = document.querySelector(".catalogo");
+const t_destaque = document.querySelector("#t_destaque");
+const t_colecao = document.querySelector("#t_colecao");
+const t_produto = document.querySelector("#t_produto");
 
-    linkCategoria.href = `#colecao-${categoria.id}`;
-    atalho.querySelector("img").src = categoria.imagemCategoria;
-    atalho.querySelector("img").alt = categoria.nome;
-    atalho.querySelector("h2").textContent = categoria.nome;
+function montar(dados) {
+    const atalho = t_categoria.content.cloneNode(true);
+    const link = atalho.querySelector("a");
+    /* template categoria */
+    link.href = `#colecao-${dados.id}`;
+    atalho.querySelector("img").src = dados.imagemCategoria;
+    atalho.querySelector("img").alt = dados.nome;
+    atalho.querySelector("h2").textContent = dados.nome;
     atalho.querySelector("p").textContent =
-        `A partir de ${formatarPreco.format(categoria.precoInicial)}`;
-    gradeCategorias.append(atalho);
+        `A partir de ${moeda.format(dados.precoInicial)}`;
+    opcoes.append(atalho);
 
-    const banner = templateBanner.content.cloneNode(true);
-    const secaoBanner = banner.querySelector("section");
+    const destaque = t_destaque.content.cloneNode(true);
 
-    secaoBanner.id = `colecao-${categoria.id}`;
-    banner.querySelector("h2").textContent = categoria.nome;
-    banner.querySelector(".descricao-banner").textContent = categoria.descricaoBanner;
-    banner.querySelector("a").href = `#itens-${categoria.id}`;
-    banner.querySelector("img").src = categoria.imagemBanner;
-    banner.querySelector("img").alt = `Coleção de ${categoria.nome} Mangata Gallo`;
+    destaque.querySelector("section").id = `colecao-${dados.id}`;
+    destaque.querySelector("h2").textContent = dados.nome;
+    destaque.querySelector(".texto").textContent = dados.descricaoBanner;
+    destaque.querySelector("a").href = `#itens-${dados.id}`;
+    destaque.querySelector("img").src = dados.imagemBanner;
+    destaque.querySelector("img").alt = `Coleção de ${dados.nome} Mangata Gallo`;
 
-    const colecao = templateColecao.content.cloneNode(true);
-    const secaoColecao = colecao.querySelector("section");
+    const colecao = t_colecao.content.cloneNode(true);
 
-    secaoColecao.id = `itens-${categoria.id}`;
-    colecao.querySelector("h2").textContent = `${categoria.nome} em destaque`;
-    colecao.querySelector(".grade-itens").dataset.categoria = categoria.id;
+    colecao.querySelector("section").id = `itens-${dados.id}`;
+    colecao.querySelector("h2").textContent = `${dados.nome} em destaque`;
+    colecao.querySelector(".grade").dataset.categoria = dados.id;
 
-    catalogo.append(banner, colecao);
+    catalogo.append(destaque, colecao);
 }
 
-function renderizarProduto(produto) {
-    const cartao = templateProduto.content.cloneNode(true);
-    const precoAVista = formatarPreco.format(produto.precoAvista);
-    const valorParcela = formatarPreco.format(produto.valorParcela);
+function produto(dados) {
+    const cartao = t_produto.content.cloneNode(true);
+    const avista = moeda.format(dados.precoAvista);
+    const parcela = moeda.format(dados.valorParcela);
 
-    cartao.querySelector("img").src = produto.imagem;
-    cartao.querySelector("img").alt = produto.nome;
-    cartao.querySelector("h3").textContent = produto.nome;
-    cartao.querySelector(".item-descricao").textContent = produto.descricao;
-    cartao.querySelector(".precoavista").textContent = precoAVista;
-    cartao.querySelector(".quantidade-parcelas").textContent = produto.quantidadeParcelas;
-    cartao.querySelector(".preco-parcela").textContent = valorParcela;
+    cartao.querySelector("img").src = dados.imagem;
+    cartao.querySelector("img").alt = dados.nome;
+    cartao.querySelector("h3").textContent = dados.nome;
+    cartao.querySelector(".detalhe").textContent = dados.descricao;
+    cartao.querySelector(".avista").textContent = avista;
+    cartao.querySelector(".parcelas").textContent = dados.quantidadeParcelas;
+    cartao.querySelector(".parcela").textContent = parcela;
 
     const grade = document.querySelector(
-        `.grade-itens[data-categoria="${produto.categoria}"]`
+        `.grade[data-categoria="${dados.categoria}"]`
     );
     grade.append(cartao);
 }
 
-/* Dados: produtos.json fornece as categorias e os produtos para preencher a estrutura. */
 fetch("produtos.json")
     .then((resposta) => resposta.json())
     .then((dados) => {
-        dados.categorias.forEach(renderizarCategoria);
-        dados.produtos.forEach(renderizarProduto);
+        dados.categorias.forEach(montar);
+        dados.produtos.forEach(produto);
 
         if (window.location.hash) {
             const destino = document.getElementById(window.location.hash.slice(1));

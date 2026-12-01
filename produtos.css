@@ -10,13 +10,13 @@
     font-size: 28px;
 }
 
-.grid-categorias {
+.opcoes {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
 
 }
 
-.categoria-card {
+.cartao {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -25,7 +25,7 @@
 
 }
 
-.categoria-card > a {
+.cartao > a {
     padding-top: 10px;
     display: flex;
     flex-direction: column;
@@ -36,12 +36,12 @@
     text-decoration: none;
 }
 
-.categoria-card > a:focus-visible {
+.cartao > a:focus-visible {
     outline: 2px solid #edc74b;
     outline-offset: 6px;
 }
 
-.imagem-categoria {
+.imagem {
     width: 110px;
     height: 110px;
     margin-bottom: 15px;
@@ -52,30 +52,30 @@
     transition: transform 0.2s ease;
 }
 
-.categoria-card > a:hover .imagem-categoria,
-.categoria-card > a:focus-visible .imagem-categoria {
+.cartao > a:hover .imagem,
+.cartao > a:focus-visible .imagem {
     transform: scale(1.05);
 }
 
-.imagem-categoria img {
+.imagem img {
     display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-.categoria-card h2 {
+.cartao h2 {
     margin-bottom: 8px;
     color: #353535;
 }
 
-.categoria-card p {
+.cartao p {
     color: #777777;
     font-weight: 400;
     font-size: 10px;
 }
 
-.banner-categoria {
+.destaque {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
@@ -88,23 +88,23 @@
     color: #FEFCFB;
 }
 
-.conteudo-banner {
+.conteudo {
     padding: 40px;
 }
 
-.conteudo-banner > p:first-child {
+.conteudo > p:first-child {
     color: #edc74b;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
 
-.conteudo-banner h2 {
+.conteudo h2 {
     margin: 10px 0 15px;
     color: #edc74b;
     font-size: 42px;
 }
 
-.conteudo-banner a {
+.conteudo a {
     display: inline-block;
     margin-top: 20px;
     padding: 12px 20px;
@@ -114,7 +114,7 @@
     border-radius: 25px;
 }
 
-.banner-categoria > img {
+.destaque > img {
     width: 100%;
     height: 320px;
     object-fit: cover;
@@ -131,17 +131,17 @@
     margin-bottom: 25px;
 }
 
-.grade-itens {
+.grade {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: 20px;
 }
 
-.item-catalogo {
+.produto {
     min-width: 0;
 }
 
-.item-catalogo > img {
+.produto > img {
     display: block;
     width: 100%;
     height: 220px;
@@ -149,27 +149,27 @@
     border-radius: 0;
 }
 
-.item-catalogo h3 {
+.produto h3 {
     margin: 12px 0 6px;
     color: #353535;
     font-size: 16px;
 }
 
-.item-descricao {
+.detalhe {
     min-height: 44px;
     color: #777777;
     font-size: 14px;
     line-height: 1.5;
 }
 
-.item-preco {
+.preco {
     margin-top: 10px;
     color: #353535;
     font-size: 14px;
     line-height: 1.5;
 }
 
-.botao-voltar-topo {
+.subir {
     position: fixed;
     right: 20px;
     bottom: 20px;
@@ -188,48 +188,48 @@
     box-shadow: 0 4px 12px rgba(32, 32, 30, 0.25);
 }
 
-.botao-voltar-topo:hover,
-.botao-voltar-topo:focus-visible {
+.subir:hover,
+.subir:focus-visible {
     background-color: #20201E;
     color: #edc74b;
 }
 
 @media (max-width: 900px) {
-    .grade-itens {
+    .grade {
         grid-template-columns: repeat(3, 1fr);
     }
 }
 
 @media (max-width: 768px) {
-    .grid-categorias {
+    .opcoes {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media (max-width: 600px) {
-    .banner-categoria {
+    .destaque {
         grid-template-columns: 1fr;
         margin: 35px auto;
     }
 
-    .conteudo-banner {
+    .conteudo {
         padding: 28px 20px;
     }
 
-    .conteudo-banner h2 {
+    .conteudo h2 {
         font-size: 34px;
     }
 
-    .banner-categoria > img {
+    .destaque > img {
         height: 240px;
     }
 
-    .grade-itens {
+    .grade {
         grid-template-columns: repeat(2, 1fr);
         gap: 15px;
     }
 
-    .item-catalogo > img {
+    .produto > img {
         height: 180px;
     }
 }
@@ -239,22 +239,22 @@
         font-size: 22px;
     }
 
-    .grid-categorias {
+    .opcoes {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .imagem-categoria {
+    .imagem {
         width: 100px;
         height: 100px;
     }
 }
 
 @media (max-width: 380px) {
-    .grade-itens {
+    .grade {
         grid-template-columns: 1fr;
     }
 
-    .item-catalogo > img {
+    .produto > img {
         height: 260px;
     }
 }
