@@ -9,14 +9,14 @@
     margin: 0 auto;
 }
 .card:hover {
-    background-color: #9c0d38;
-    color: #fefcfb;
+    background-color: #D6D6D6;
+    color: #20201E;
 
 }
 
 .card {
     flex: 1;
-    background-color: #CE5374;
+    background-color: #ECECEC;
     padding: 20px;
     border-radius: 10px;
 }
