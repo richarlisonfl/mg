@@ -25,7 +25,7 @@ main h2 {
 }
 
 header {
-    border-bottom: 4px solid #CE5374;
+    border-bottom: 4px solid whitesmoke;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
