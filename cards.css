@@ -17,15 +17,22 @@
 .card {
     flex: 1;
     background-color: #ECECEC;
-    border: 2px solid #CE5374;
-    padding: 20px;
+    border-bottom: 4px solid #CE5374;
     border-radius: 10px;
+    overflow: hidden;
 }
 
 .card > a {
     display: block;
+    padding-bottom: 20px;
     color: inherit;
     text-decoration: none;
+}
+
+.card h3,
+.card p {
+    margin-right: 20px;
+    margin-left: 20px;
 }
 
 .card > a:focus-visible {
@@ -38,7 +45,6 @@
     height: 180px;
     object-fit: cover;
     background-color: #872f2f;
-    border-radius: 8px;
     margin-bottom: 15px;
 }
 
