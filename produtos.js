@@ -3,6 +3,7 @@ const formatarPreco = new Intl.NumberFormat("pt-BR", {
     currency: "BRL"
 });
 
+/* Estrutura: containers e templates definidos em produtos.html. */
 const gradeCategorias = document.querySelector(".grid-categorias");
 const catalogo = document.querySelector(".catalogo-categorias");
 const templateCategoria = document.querySelector("#templateCategoria");
@@ -61,6 +62,7 @@ function renderizarProduto(produto) {
     grade.append(cartao);
 }
 
+/* Dados: produtos.json fornece as categorias e os produtos para preencher a estrutura. */
 fetch("produtos.json")
     .then((resposta) => resposta.json())
     .then((dados) => {
