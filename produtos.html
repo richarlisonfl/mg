@@ -3,9 +3,11 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#87A878">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="produtos.css">
+    <script src="produtos.js" defer></script>
     <title>M.G. | Mangata Gallo</title>
 </head>
 
@@ -30,214 +32,50 @@
     <main>
         <section class="secao-categorias">
             <h1>COMPRE POR CATEGORIA</h1>
-
-            <div class="grid-categorias">
-                <article class="categoria-card">
-                    <a href="#colecao-aneis">
-                        <div class="imagem-categoria">
-                            <img src="img/0001.png" alt="Anéis">
-                        </div>
-                        <h2>Anéis</h2>
-                        <p>A partir de R$ 100,00</p>
-                    </a>
-                </article>
-
-                <article class="categoria-card">
-                    <a href="#colecao-brincos">
-                        <div class="imagem-categoria">
-                            <img src="img/0002.png" alt="Brincos">
-                        </div>
-                        <h2>Brincos</h2>
-                        <p>A partir de R$ 20,00</p>
-                    </a>
-                </article>
-
-                <article class="categoria-card">
-                    <a href="#colecao-colares">
-                        <div class="imagem-categoria">
-                            <img src="img/0003.png" alt="Colares">
-                        </div>
-                        <h2>Colares</h2>
-                        <p>A partir de R$ 30,00</p>
-                    </a>
-                </article>
-
-                <article class="categoria-card">
-                    <a href="#colecao-pulseiras" aria-label="Ver coleção de pulseiras">
-                        <div class="imagem-categoria">
-                            <img src="img/0004.png" alt="Pulseiras">
-                        </div>
-                        <h2>Pulseiras</h2>
-                        <p>A partir de R$ 20,00</p>
-                    </a>
-                </article>
-            </div>
+            <div class="grid-categorias"></div>
         </section>
 
-        <section class="banner-categoria" id="colecao-aneis">
-            <div class="conteudo-banner">
-                <p>Categoria em destaque</p>
-                <h2>Anéis</h2>
-                <p>Encontre a peça que representa sua história, com opções inspiradas em universos lendários e mágicos.</p>
-                <a href="#itens-aneis">Ver coleção</a>
-            </div>
-            <img src="img/aneis.png" alt="Coleção de anéis Mangata Gallo">
-        </section>
+        <div class="catalogo-categorias"></div>
 
-        <section class="secao-colecao" id="itens-aneis">
-            <h2>Anéis em destaque</h2>
+        <template id="template-categoria">
+            <article class="categoria-card">
+                <a>
+                    <div class="imagem-categoria">
+                        <img src="" alt="">
+                    </div>
+                    <h2></h2>
+                    <p></p>
+                </a>
+            </article>
+        </template>
 
-            <div class="grade-itens">
-                <article class="item-catalogo">
-                    <img src="img/default.jpg" alt="Anel da Lenda">
-                    <h3>Anel da Lenda</h3>
-                    <p class="item-descricao">Anel inspirado em artefatos lendários da fantasia.</p>
-                    <p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p>
-                </article>
+        <template id="template-banner-categoria">
+            <section class="banner-categoria">
+                <div class="conteudo-banner">
+                    <p>Categoria em destaque</p>
+                    <h2></h2>
+                    <p class="descricao-banner"></p>
+                    <a>Ver coleção</a>
+                </div>
+                <img src="" alt="">
+            </section>
+        </template>
 
-                <article class="item-catalogo">
-                    <img src="img/default.jpg" alt="Anel Reino Antigo">
-                    <h3>Anel Reino Antigo</h3>
-                    <p class="item-descricao">Peça delicada com detalhes inspirados em reinos mágicos.</p>
-                    <p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p>
-                </article>
+        <template id="template-secao-colecao">
+            <section class="secao-colecao">
+                <h2></h2>
+                <div class="grade-itens"></div>
+            </section>
+        </template>
 
-                <article class="item-catalogo">
-                    <img src="img/default.jpg" alt="Anel Símbolo Arcano">
-                    <h3>Anel Símbolo Arcano</h3>
-                    <p class="item-descricao">Anel com símbolo místico para um visual exclusivo.</p>
-                    <p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p>
-                </article>
-
-                <article class="item-catalogo">
-                    <img src="img/default.jpg" alt="Anel Guardião">
-                    <h3>Anel Guardião</h3>
-                    <p class="item-descricao">Um anel elegante inspirado em personagens lendários.</p>
-                    <p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p>
-                </article>
-
-                <article class="item-catalogo">
-                    <img src="img/default.jpg" alt="Anel Porta Encanto">
-                    <h3>Anel Porta Encanto</h3>
-                    <p class="item-descricao">Acabamento sofisticado para compor o dia a dia.</p>
-                    <p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p>
-                </article>
-
-                <article class="item-catalogo">
-                    <img src="img/default.jpg" alt="Anel Estrela da Terra">
-                    <h3>Anel Estrela da Terra</h3>
-                    <p class="item-descricao">Detalhes delicados inspirados em constelações antigas.</p>
-                    <p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p>
-                </article>
-
-                <article class="item-catalogo">
-                    <img src="img/default.jpg" alt="Anel Um Artefato">
-                    <h3>Anel Um Artefato</h3>
-                    <p class="item-descricao">Peça clássica para quem gosta de histórias fantásticas.</p>
-                    <p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p>
-                </article>
-
-                <article class="item-catalogo">
-                    <img src="img/default.jpg" alt="Anel Coleção Mística">
-                    <h3>Anel Coleção Mística</h3>
-                    <p class="item-descricao">Anel versátil com acabamento inspirado em joias medievais.</p>
-                    <p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p>
-                </article>
-
-                <article class="item-catalogo">
-                    <img src="img/default.jpg" alt="Anel Caminho das Lendas">
-                    <h3>Anel Caminho das Lendas</h3>
-                    <p class="item-descricao">Uma peça marcante para completar seu estilo.</p>
-                    <p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p>
-                </article>
-
-                <article class="item-catalogo">
-                    <img src="img/default.jpg" alt="Anel Universo Próprio">
-                    <h3>Anel Universo Próprio</h3>
-                    <p class="item-descricao">Anel elegante com detalhes que contam uma história.</p>
-                    <p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p>
-                </article>
-            </div>
-        </section>
-
-        <section class="banner-categoria" id="colecao-brincos">
-            <div class="conteudo-banner">
-                <p>Categoria em destaque</p>
-                <h2>Brincos</h2>
-                <p>Escolha brincos delicados e expressivos para completar seus momentos especiais.</p>
-                <a href="#itens-brincos">Ver coleção</a>
-            </div>
-            <img src="img/brincos.png" alt="Coleção de brincos Mangata Gallo">
-        </section>
-
-        <section class="secao-colecao" id="itens-brincos">
-            <h2>Brincos em destaque</h2>
-            <div class="grade-itens">
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Brinco Lenda"><h3>Brinco Lenda</h3><p class="item-descricao">Brinco delicado inspirado em histórias fantásticas.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Brinco Reino Antigo"><h3>Brinco Reino Antigo</h3><p class="item-descricao">Peça elegante com detalhes inspirados em reinos mágicos.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Brinco Símbolo Arcano"><h3>Brinco Símbolo Arcano</h3><p class="item-descricao">Brinco com símbolo místico para um visual exclusivo.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Brinco Guardião"><h3>Brinco Guardião</h3><p class="item-descricao">Um brinco refinado inspirado em personagens lendários.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Brinco Porta Encanto"><h3>Brinco Porta Encanto</h3><p class="item-descricao">Acabamento sofisticado para compor o dia a dia.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Brinco Estrela da Terra"><h3>Brinco Estrela da Terra</h3><p class="item-descricao">Detalhes delicados inspirados em constelações antigas.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Brinco Um Artefato"><h3>Brinco Um Artefato</h3><p class="item-descricao">Peça clássica para quem gosta de histórias fantásticas.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Brinco Coleção Mística"><h3>Brinco Coleção Mística</h3><p class="item-descricao">Brinco versátil com acabamento elegante e mágico.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Brinco Caminho das Lendas"><h3>Brinco Caminho das Lendas</h3><p class="item-descricao">Uma peça marcante para completar seu estilo.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Brinco Universo Próprio"><h3>Brinco Universo Próprio</h3><p class="item-descricao">Brinco elegante com detalhes que contam uma história.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-            </div>
-        </section>
-
-        <section class="banner-categoria" id="colecao-colares">
-            <div class="conteudo-banner">
-                <p>Categoria em destaque</p>
-                <h2>Colares</h2>
-                <p>Descubra colares que transformam sua personalidade em uma joia única.</p>
-                <a href="#itens-colares">Ver coleção</a>
-            </div>
-            <img src="img/colares.png" alt="Coleção de colares Mangata Gallo">
-        </section>
-
-        <section class="secao-colecao" id="itens-colares">
-            <h2>Colares em destaque</h2>
-            <div class="grade-itens">
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Colar Lenda"><h3>Colar Lenda</h3><p class="item-descricao">Colar inspirado em artefatos lendários da fantasia.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Colar Reino Antigo"><h3>Colar Reino Antigo</h3><p class="item-descricao">Peça delicada com detalhes inspirados em reinos mágicos.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Colar Símbolo Arcano"><h3>Colar Símbolo Arcano</h3><p class="item-descricao">Colar com símbolo místico para um visual exclusivo.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Colar Guardião"><h3>Colar Guardião</h3><p class="item-descricao">Um colar elegante inspirado em personagens lendários.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Colar Porta Encanto"><h3>Colar Porta Encanto</h3><p class="item-descricao">Acabamento sofisticado para compor o dia a dia.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Colar Estrela da Terra"><h3>Colar Estrela da Terra</h3><p class="item-descricao">Detalhes delicados inspirados em constelações antigas.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Colar Um Artefato"><h3>Colar Um Artefato</h3><p class="item-descricao">Peça clássica para quem gosta de histórias fantásticas.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Colar Coleção Mística"><h3>Colar Coleção Mística</h3><p class="item-descricao">Colar versátil com acabamento inspirado em joias medievais.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Colar Caminho das Lendas"><h3>Colar Caminho das Lendas</h3><p class="item-descricao">Uma peça marcante para completar seu estilo.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Colar Universo Próprio"><h3>Colar Universo Próprio</h3><p class="item-descricao">Colar elegante com detalhes que contam uma história.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-            </div>
-        </section>
-
-        <section class="banner-categoria" id="colecao-pulseiras">
-            <div class="conteudo-banner">
-                <p>Categoria em destaque</p>
-                <h2>Pulseiras</h2>
-                <p>Combine pulseiras especiais e leve um detalhe mágico para seu dia a dia.</p>
-                <a href="#itens-pulseiras">Ver coleção</a>
-            </div>
-            <img src="img/pulseiras.png" alt="Coleção de pulseiras Mangata Gallo">
-        </section>
-
-        <section class="secao-colecao" id="itens-pulseiras">
-            <h2>Pulseiras em destaque</h2>
-            <div class="grade-itens">
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Pulseira Lenda"><h3>Pulseira Lenda</h3><p class="item-descricao">Pulseira inspirada em artefatos lendários da fantasia.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Pulseira Reino Antigo"><h3>Pulseira Reino Antigo</h3><p class="item-descricao">Peça delicada com detalhes inspirados em reinos mágicos.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Pulseira Símbolo Arcano"><h3>Pulseira Símbolo Arcano</h3><p class="item-descricao">Pulseira com símbolo místico para um visual exclusivo.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Pulseira Guardião"><h3>Pulseira Guardião</h3><p class="item-descricao">Uma pulseira elegante inspirada em personagens lendários.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Pulseira Porta Encanto"><h3>Pulseira Porta Encanto</h3><p class="item-descricao">Acabamento sofisticado para compor o dia a dia.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Pulseira Estrela da Terra"><h3>Pulseira Estrela da Terra</h3><p class="item-descricao">Detalhes delicados inspirados em constelações antigas.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Pulseira Um Artefato"><h3>Pulseira Um Artefato</h3><p class="item-descricao">Peça clássica para quem gosta de histórias fantásticas.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Pulseira Coleção Mística"><h3>Pulseira Coleção Mística</h3><p class="item-descricao">Pulseira versátil com acabamento inspirado em joias medievais.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Pulseira Caminho das Lendas"><h3>Pulseira Caminho das Lendas</h3><p class="item-descricao">Uma peça marcante para completar seu estilo.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-                <article class="item-catalogo"><img src="img/default.jpg" alt="Pulseira Universo Próprio"><h3>Pulseira Universo Próprio</h3><p class="item-descricao">Pulseira elegante com detalhes que contam uma história.</p><p class="item-preco"><strong>R$ 59,90</strong> em até 1x de <strong>R$ 59,90</strong> sem juros</p></article>
-            </div>
-        </section>
-
+        <template id="template-item-catalogo">
+            <article class="item-catalogo">
+                <img src="" alt="">
+                <h3></h3>
+                <p class="item-descricao"></p>
+                <p class="item-preco">À vista: <strong class="preco-a-vista"></strong> ou em até <span class="quantidade-parcelas"></span>x de <strong class="preco-parcela"></strong> sem juros</p>
+            </article>
+        </template>
     </main>
 
     <footer>

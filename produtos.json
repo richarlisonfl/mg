@@ -1,0 +1,398 @@
+{
+  "categorias": [
+    {
+      "id": "aneis",
+      "nome": "Anéis",
+      "precoInicial": 99.99,
+      "imagem": "img/0001.png",
+      "imagemBanner": "img/aneis.png",
+      "descricaoBanner": "Encontre a peça que representa sua história, com opções inspiradas em universos lendários e mágicos."
+    },
+    {
+      "id": "brincos",
+      "nome": "Brincos",
+      "precoInicial": 19.99,
+      "imagem": "img/0002.png",
+      "imagemBanner": "img/brincos.png",
+      "descricaoBanner": "Escolha brincos delicados e expressivos para completar seus momentos especiais."
+    },
+    {
+      "id": "colares",
+      "nome": "Colares",
+      "precoInicial": 29.99,
+      "imagem": "img/0003.png",
+      "imagemBanner": "img/colares.png",
+      "descricaoBanner": "Descubra colares que transformam sua personalidade em uma joia única."
+    },
+    {
+      "id": "pulseiras",
+      "nome": "Pulseiras",
+      "precoInicial": 19.99,
+      "imagem": "img/0004.png",
+      "imagemBanner": "img/pulseiras.png",
+      "descricaoBanner": "Combine pulseiras especiais e leve um detalhe mágico para seu dia a dia."
+    }
+  ],
+  "produtos": [
+    {
+      "categoria": "aneis",
+      "nome": "Anel da Lenda",
+      "descricao": "Anel inspirado em artefatos lendários da fantasia.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "aneis",
+      "nome": "Anel Reino Antigo",
+      "descricao": "Peça delicada com detalhes inspirados em reinos mágicos.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "aneis",
+      "nome": "Anel Símbolo Arcano",
+      "descricao": "Anel com símbolo místico para um visual exclusivo.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "aneis",
+      "nome": "Anel Guardião",
+      "descricao": "Um anel elegante inspirado em personagens lendários.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "aneis",
+      "nome": "Anel Porta Encanto",
+      "descricao": "Acabamento sofisticado para compor o dia a dia.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "aneis",
+      "nome": "Anel Estrela da Terra",
+      "descricao": "Detalhes delicados inspirados em constelações antigas.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "aneis",
+      "nome": "Anel Um Artefato",
+      "descricao": "Peça clássica para quem gosta de histórias fantásticas.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "aneis",
+      "nome": "Anel Coleção Mística",
+      "descricao": "Anel versátil com acabamento inspirado em joias medievais.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "aneis",
+      "nome": "Anel Caminho das Lendas",
+      "descricao": "Uma peça marcante para completar seu estilo.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "aneis",
+      "nome": "Anel Universo Próprio",
+      "descricao": "Anel elegante com detalhes que contam uma história.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "brincos",
+      "nome": "Brinco Lenda",
+      "descricao": "Brinco delicado inspirado em histórias fantásticas.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "brincos",
+      "nome": "Brinco Reino Antigo",
+      "descricao": "Peça elegante com detalhes inspirados em reinos mágicos.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "brincos",
+      "nome": "Brinco Símbolo Arcano",
+      "descricao": "Brinco com símbolo místico para um visual exclusivo.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "brincos",
+      "nome": "Brinco Guardião",
+      "descricao": "Um brinco refinado inspirado em personagens lendários.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "brincos",
+      "nome": "Brinco Porta Encanto",
+      "descricao": "Acabamento sofisticado para compor o dia a dia.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "brincos",
+      "nome": "Brinco Estrela da Terra",
+      "descricao": "Detalhes delicados inspirados em constelações antigas.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "brincos",
+      "nome": "Brinco Um Artefato",
+      "descricao": "Peça clássica para quem gosta de histórias fantásticas.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "brincos",
+      "nome": "Brinco Coleção Mística",
+      "descricao": "Brinco versátil com acabamento elegante e mágico.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "brincos",
+      "nome": "Brinco Caminho das Lendas",
+      "descricao": "Uma peça marcante para completar seu estilo.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "brincos",
+      "nome": "Brinco Universo Próprio",
+      "descricao": "Brinco elegante com detalhes que contam uma história.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "colares",
+      "nome": "Colar Lenda",
+      "descricao": "Colar inspirado em artefatos lendários da fantasia.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "colares",
+      "nome": "Colar Reino Antigo",
+      "descricao": "Peça delicada com detalhes inspirados em reinos mágicos.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "colares",
+      "nome": "Colar Símbolo Arcano",
+      "descricao": "Colar com símbolo místico para um visual exclusivo.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "colares",
+      "nome": "Colar Guardião",
+      "descricao": "Um colar elegante inspirado em personagens lendários.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "colares",
+      "nome": "Colar Porta Encanto",
+      "descricao": "Acabamento sofisticado para compor o dia a dia.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "colares",
+      "nome": "Colar Estrela da Terra",
+      "descricao": "Detalhes delicados inspirados em constelações antigas.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "colares",
+      "nome": "Colar Um Artefato",
+      "descricao": "Peça clássica para quem gosta de histórias fantásticas.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "colares",
+      "nome": "Colar Coleção Mística",
+      "descricao": "Colar versátil com acabamento inspirado em joias medievais.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "colares",
+      "nome": "Colar Caminho das Lendas",
+      "descricao": "Uma peça marcante para completar seu estilo.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "colares",
+      "nome": "Colar Universo Próprio",
+      "descricao": "Colar elegante com detalhes que contam uma história.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "pulseiras",
+      "nome": "Pulseira Lenda",
+      "descricao": "Pulseira inspirada em artefatos lendários da fantasia.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "pulseiras",
+      "nome": "Pulseira Reino Antigo",
+      "descricao": "Peça delicada com detalhes inspirados em reinos mágicos.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "pulseiras",
+      "nome": "Pulseira Símbolo Arcano",
+      "descricao": "Pulseira com símbolo místico para um visual exclusivo.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "pulseiras",
+      "nome": "Pulseira Guardião",
+      "descricao": "Uma pulseira elegante inspirada em personagens lendários.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "pulseiras",
+      "nome": "Pulseira Porta Encanto",
+      "descricao": "Acabamento sofisticado para compor o dia a dia.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "pulseiras",
+      "nome": "Pulseira Estrela da Terra",
+      "descricao": "Detalhes delicados inspirados em constelações antigas.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "pulseiras",
+      "nome": "Pulseira Um Artefato",
+      "descricao": "Peça clássica para quem gosta de histórias fantásticas.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "pulseiras",
+      "nome": "Pulseira Coleção Mística",
+      "descricao": "Pulseira versátil com acabamento inspirado em joias medievais.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "pulseiras",
+      "nome": "Pulseira Caminho das Lendas",
+      "descricao": "Uma peça marcante para completar seu estilo.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    },
+    {
+      "categoria": "pulseiras",
+      "nome": "Pulseira Universo Próprio",
+      "descricao": "Pulseira elegante com detalhes que contam uma história.",
+      "precoAvista": 59.9,
+      "quantidadeParcelas": 1,
+      "valorParcela": 59.9,
+      "imagem": "img/default.jpg"
+    }
+  ]
+}

@@ -7,10 +7,12 @@
 body {
     font-family: 'Montserrat', sans-serif;
     color: #20201E;
+    background-color: #87A878;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
     scroll-behavior: smooth;
+    padding-top: env(safe-area-inset-top, 0px);
 }
 main {
     flex: 1;
